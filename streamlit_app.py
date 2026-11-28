@@ -68,27 +68,7 @@ st.caption(
     "against your default resume and generate tailored interview prep or gap analysis."
 )
 
-# --- Sidebar: Default Resume State & Optional Override ------------------------
-""" with st.sidebar:
-    st.header("📄 Active Resume")
-    default_resume = load_default_resume()
-    override_file = st.file_uploader(
-        "Optional: override default resume (.md or .txt)",
-        type=["md", "txt", "pdf", "jpeg"],
-    )
-    if override_file is not None:
-        active_resume = override_file.read().decode("utf-8")
-        st.success(f"Using uploaded resume: `{override_file.name}`")
-    else:
-        active_resume = default_resume
-        if active_resume:
-            st.info(f"Loaded default resume (`{DEFAULT_RESUME_PATH.name}`)")
-        else:
-            st.error("`data/default_resume.md` not found or empty!")
-
-    with st.expander("Preview Active Resume"):
-        st.markdown(active_resume or "_No resume loaded._") """
-        
+# --- Sidebar: Default Resume State & Optional Override -----------------------
 with st.sidebar:
     st.header("📄 Active Resume")
     default_resume = load_default_resume()
