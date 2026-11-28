@@ -26,8 +26,8 @@ def get_secret(key: str, default: str = "") -> str:
     return default
 
 
-GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "") | get_secret("GEMINI_API_KEY", "")
-VISION_MODEL = os.getenv("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite") | get_secret("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite")
+GEMINI_API_KEY = os.getenv("GEMINI_API_KEY", "") # get_secret("GEMINI_API_KEY", "")
+VISION_MODEL = os.getenv("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite") # get_secret("GEMINI_VISION_MODEL", "gemini-3.5-flash-lite")
 
-OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434") | get_secret("OLLAMA_HOST", "http://localhost:11434")
-OLLAMA_VISION_MODEL = os.getenv("OLLAMA_VISION_MODEL", "gemma4") | get_secret("OLLAMA_VISION_MODEL", "qwen3-vl:8b")
+OLLAMA_HOST = os.getenv("OLLAMA_HOST", "http://localhost:11434") # get_secret("OLLAMA_HOST", "http://localhost:11434")
+OLLAMA_VISION_MODEL = os.getenv("OLLAMA_VISION_MODEL", "gemma4") # get_secret("OLLAMA_VISION_MODEL", "qwen3-vl:8b")
